@@ -1,5 +1,7 @@
 # The Mass Every Day of the Year (1916): the Roman Missal in English
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762079.svg)](https://doi.org/10.5281/zenodo.24762079)
+
 The English of the Roman Missal as printed in *The Mass Every Day of the Year*: every Introit, Collect, Gradual (with its Tract, Alleluia or Sequence), Offertory, Secret, Communion and Postcommunion printed in full, with the Ordinary of the Mass and the Prefaces.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com).
@@ -68,7 +70,7 @@ Spelling, capitals and punctuation are the book's.
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762079](https://doi.org/10.5281/zenodo.24762079), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762080](https://doi.org/10.5281/zenodo.24762080)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
